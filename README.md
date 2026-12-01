@@ -18,11 +18,11 @@ Groundwater exploration in the elevated Ishan plateau (Anambra Basin, Nigeria) i
 ## 📊 Key Results & Visuals
 
 ### 1. Groundwater Potential Zonation (GWPZ)
-![GWPZ Map](Figure_4_GWPZ_Map.png)
+![GWPZ Map](Figure_4_GWPZ_Map.jpeg)
 *Spatial distribution of groundwater potential. High and Very High potential zones cluster around thick sand corridors (VES 12, 13, 1, and 10).*
 
 ### 2. Dar-Zarrouk Parameter Maps
-![Dar Zarrouk Maps](Figure_3_DarZarrouk_Maps.png)
+![Dar Zarrouk Maps](Figure_3_DarZarrouk_Maps.jpeg)
 *(Left) Aquifer Transverse Resistance (\(T_r\)) showing thick sand packages. (Right) Overburden Longitudinal Conductance (\(S_{ov}\)) showing poor natural protection against surface contaminants.*
 
 ## 💡 Conclusion & Recommendations
